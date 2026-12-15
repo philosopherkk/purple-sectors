@@ -2,6 +2,12 @@
 
 Git-sourced history for this board. Entries follow commits on `main`, not chat notes.
 
+## [1.1] — 2026-12-15
+
+- **Commit:** `fed596b` (`fed596b3418071f0c3ab3f6055247fea3049704a`)
+- **Summary:** Switch Purple Sectors to iRacing 2027 Season 1 (`S1_START` 15 Dec 2026 UTC); twelve-week schedules for seven series; S1 labels and track dossiers for new layouts.
+- **Files:** `data-series.js`, `data-app.js`, `data-tracks.js`, `index.html`, `VERSION`, `CHANGELOG.md`
+
 ## [1.0] — 2026-09-19
 
 - **Commit:** `4bcc965` (`4bcc965082bf19440d6415110b65c68fcde5e858`)

@@ -1,7 +1,7 @@
 /** Public content edition — bump on every publish (see VERSION + AGENTS.md). */
-const CONTENT_VERSION = '1.0';
+const CONTENT_VERSION = '1.1';
 /** Last content update date, Hong Kong time (YYYY-MM-DD). */
-const CONTENT_UPDATED = '2026-09-19';
+const CONTENT_UPDATED = '2026-12-15';
 const CHANGELOG_URL = 'https://github.com/philosopherkk/purple-sectors/blob/main/CHANGELOG.md';
 const COMMITS_URL = 'https://github.com/philosopherkk/purple-sectors/commits/main';
 
@@ -86,7 +86,7 @@ const sel = document.getElementById('weekSelect');
 for(let w=1;w<=12;w++){
   const o=document.createElement('option');
   o.value=w;
-  o.textContent='S4 Week '+w+' · '+new Date(S4_START+(w-1)*7*86400000).toISOString().slice(0,10);
+  o.textContent='S1 Week '+w+' · '+new Date(S1_START+(w-1)*7*86400000).toISOString().slice(0,10);
   sel.appendChild(o);
 }
 function renderArchive(){
@@ -118,6 +118,6 @@ document.querySelectorAll('nav a[data-go]').forEach(a=>{
 (function stampHistory(){
   const el = document.getElementById('histStamp');
   if(!el) return;
-  el.innerHTML = 'Purple · Season 4 · v'+CONTENT_VERSION+' · updated '+CONTENT_UPDATED+' HKT · <a href="'+CHANGELOG_URL+'" target="_blank" rel="noopener">History</a> · <a href="'+COMMITS_URL+'" target="_blank" rel="noopener">Commits</a>';
+  el.innerHTML = 'Purple · Season 1 2027 · v'+CONTENT_VERSION+' · updated '+CONTENT_UPDATED+' HKT · <a href="'+CHANGELOG_URL+'" target="_blank" rel="noopener">History</a> · <a href="'+COMMITS_URL+'" target="_blank" rel="noopener">Commits</a>';
 })();
 applyLive();
